@@ -16,5 +16,5 @@ Reads analog value from LDR on GPIO 34 every 500ms and prints it to Serial Monit
 | LDR (via divider) | GPIO 34 |
 
 ## Part of
-[EC Simplified](https://youtube.com/@ec-simplified) — ESP32 beginner series
+[EC Simplified](https://www.youtube.com/@ECSimplifiedKannada) — ESP32 beginner series
 
